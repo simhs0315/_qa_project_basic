@@ -38,6 +38,7 @@ pipeline {
                 bat 'newman run "api_tests/JSONPlaceholder API Test.postman_collection.json"'
             }
         }
-}
+
+    
     }
 }
