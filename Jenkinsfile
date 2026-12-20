@@ -38,5 +38,11 @@ pipeline {
                 bat 'newman run "api_tests/JSONPlaceholder API Test.postman_collection.json"'
             }
         }
+
+        stage('Verify CI Failure Detection') {
+            steps {
+             bat 'exit /b 1'
+            }
+}
     }
 }
